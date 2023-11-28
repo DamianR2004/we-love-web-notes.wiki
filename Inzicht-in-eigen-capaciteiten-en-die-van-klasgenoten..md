@@ -91,6 +91,15 @@ Als eerste
 ## Documentatie ## 
 
 
+### Bronnen ### 
+
+* 
+* 
+* 
+* 
+* 
+* 
+
 # Anna-Kyra # 
 
 Als eerste 
@@ -108,6 +117,15 @@ Als eerste
 
 
 ## Documentatie ## 
+
+### Bronnen ### 
+
+* 
+* 
+* 
+* 
+* 
+* 
 
 
 # Capaciteiten van mijzelf # 

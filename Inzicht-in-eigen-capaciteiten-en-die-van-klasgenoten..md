@@ -74,7 +74,7 @@ Tenslotte heb ik ook nog even in de wiki gekeken. Voor deze repo staat alles hee
 
 # Christopher # 
 
-Als eerste 
+Ook heb ik de pagina van Christopher bekeken, hiervoor heb ik zijn repo van de Hallen uitgekozen. Hier zag ik ook dat hij meerdere HTML bestanden aan het gebruiken is. 
 
 
 ## HTML ## 

@@ -37,13 +37,26 @@ De enige tip die ik kon vinden was dat er soms een ```alt""``` was vergeten in t
 
 ## CSS ## 
 
-Op het gebied van CSS kwam ik ook nog iets tegen wat ik nog niet eerder van gehoord had. En dat is het gebruik van het ```:where``` element. Ik had al wel eerder van 'before' en 'after' gehoord maar nog niet van dit element. 
+Op het gebied van CSS kwam ik ook nog iets tegen wat ik nog niet eerder van gehoord had. En dat is het gebruik van het ```:where()``` element. Ik had al wel eerder van 'before' en 'after' gehoord maar nog niet van dit element. Het element 'where' is samen met 'is' nog redelijk kort geleden toegevoegd aan CSS. 'where' valt onder de pseudo-classes binnen CSS. Dit zijn selectoren die elementen kunnen selecteren op basis toestand, positie in de HTML/CSS, of acties kunnen uitvoeren op het gebied van gebruikersinteractie.
+
+In dit geval past 'where' de documentstructuur aan en zorgt ervoor dat de CSS veel korter kan worden geschreven. Dit zorgt weer voor een betere structuur binnen CSS. Hieronder heb ik een voorbeeld ingevoegd van 'is'. Dit lijkt qua gebruik een beetje op 'where': 
+
+https://github.com/DamianR2004/we-love-web-notes/assets/144007686/ed317cea-4ad1-43ae-90b0-3b71638b6cba
 
 
+
+Zelf heeft Jesse het gebruikt om een betere structuur te creëren. Zo hoeven de classes card en de bijbehorende image niet meer apart geschreven te worden. Hieronder heb ik dat stukje uit zijn code neergezet: [gebruik van :where() Jesse](https://github.com/OvenMagnetron/oba/blob/73b8fd0258fd2840e060a88a76e7259e82ac05d8/styles/style.css#L503-L507)
+Iets wat nog wel een probleem kan opleveren is dat niet alle browsers dit ondersteunen, dit komt omdat dit element nog redelijk nieuw is.
+
+We zijn nu heel erg veel bezig met het schrijven van een betere structuur binnen CSS. We hebben al het gedeelte custom properties geleerd en ook Atomic Design. Bij de volgende sprint ga ik natuurlijk weer mijn CSS aanpassen en nog beter structureren, ik kan daarbij deze functie heel erg goed gebruiken. 
+
+Als tip zag ik dat niet alle kleuren werden geschreven met een Custos Property binnen de root. Om alles perfect te schrijven kan dit ook nog aangepast worden. Maar vooralsnog was alles wederom heel netjes geschreven. 
 
 
 
 ## Documentatie ## 
+
+Tenslotte heb ik ook nog even in de wiki gekeken. Voor deze repo staat alles heel mooi op volgorde van de DLC genoteerd. Ook het gebruik van Emojis is erg leuk. Daarnaast worden er ook hele goede code voorbeelden binnen de verschillende onderwerpen gegeven.
 
 
 
@@ -53,9 +66,8 @@ Op het gebied van CSS kwam ik ook nog iets tegen wat ik nog niet eerder van geho
 * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/tr
 * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/th
 * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/td
-* 
-* 
-* 
+* https://web.dev/articles/css-is-and-where
+* https://github.com/OvenMagnetron/oba/wiki
 * https://github.com/OvenMagnetron/oba
  
 

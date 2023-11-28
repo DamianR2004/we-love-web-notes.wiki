@@ -1,0 +1,101 @@
+# Inleiding # 
+
+Voor deze opdracht moest ik bij andere klasgenoten in hun wiki kijken en onderzoeken wat ik al beheers en wat ik van anderen kan leren. Dit gaat dan voornamelijk over de onderdelen HTML en CSS maar ook het gedeelte documentatie. In deze wiki pagina heb ik onder andere voorbeelden van anderen neergezet en bijbehorende bronnen van MDN. Ook zal ik uitleggen hoe ik dit bijvoorbeeld in mijn code of wiki ga verbeteren. Ik heb 3 mensen uit van verschillende tafels uitgekozen zodat ik een beter beeld krijg welke technieken er worden gebruikt. 
+
+
+# Jesse # 
+
+
+
+## HTML ## 
+
+Als eerste heb ik de pagina van Jesse bekeken, hiervoor heb ik de Repository van OBA gekozen. Ik heb eigenlijk bij iedereen de repo van de opdrachtgever gekozen omdat daar de recent geleerde en de complexere dingen in staan. Het eerste wat ik tegenkwam was dat hij het element ```table``` gebruikt. Dit kan heel erg handig zijn om tabellen te maken. Want als je bijvoorbeeld prijzen of andere informatie goed van elkaar gescheiden wilt houden is dit een goede oplossing. Voor een tabel worden in Jesse zijn code 3 verschillende elementen gebruikt namelijk:
+
+[Table HTML van Jesse](https://github.com/OvenMagnetron/oba/blob/73b8fd0258fd2840e060a88a76e7259e82ac05d8/tellerstand-abonnement/index.html#L153-L159)
+
+
+* ```tr```    
+Hiermee kun je een tabel aanmaken, als je de 2 elementen van hieronder verwerkt kan je de hoeveelheid rijen en kolommen aanpassen.
+* ```th```
+Met dit element is het mogelijk om de header voor een tabellen-groep aan te maken. Hier heb je 2 opties voor namelijk verticaal: ``` <th scope="row">#</th>``` en horizontaal: ```<th scope="col">#</th>```. row en col staan natuurlijk voor 'rows' en 'columns'. 
+
+* ```td``` Daarnaast is er ook nog dit element. Hiermee kun je data toewijzen aan de headers die je eerder hebt gemaakt. Bijvoorbeeld: ```<td>#</td>```
+
+
+<img width="772" alt="Scherm­afbeelding 2023-11-28 om 13 46 55" src="https://github.com/DamianR2004/we-love-web-notes/assets/144007686/ef4d6f43-f13f-494b-859b-5fe95b35bc01">
+
+
+Voor de html heb ik het gebruik van tables geleerd. Ik had dit nog niet eerder deze gezien dus het verbaasde me dat het bestond. Ik ga dit voor mijn Funda project nog niet gebruiken omdat ik het nergens kwijt kan in mijn pagina. Maar voor de volgende keer weet ik in ieder geval wat is en en doet. 
+
+Wat ik ook nog in de HTML zag dat het allemaal heel netjes geschreven was. Omdat er meerdere pagina's/html bestanden worden gebruikt is 
+het erg overzichtelijk. Daarnaast worden er ook classnames gebruikt die makkelijk van elkaar te onderscheiden zijn. Voor de volgende sprint ga ik weer mijn HTML herschrijven en dan ga ik dit ook doen. 
+
+De enige tip die ik kon vinden was dat er soms een ```alt""``` was vergeten in te voegen. Dit zorgt ervoor dat mensen met een screenreader geen idee hebben wat er op het scherm staat. 
+
+
+
+
+## CSS ## 
+
+Op het gebied van CSS kwam ik ook nog iets tegen wat ik nog niet eerder van gehoord had. En dat is het gebruik van het ```:where``` element. Ik had al wel eerder van 'before' en 'after' gehoord maar nog niet van dit element. 
+
+
+
+
+
+## Documentatie ## 
+
+
+
+
+### Bronnen ### 
+
+* https://developer.mozilla.org/en-US/docs/Web/HTML/Element/tr
+* https://developer.mozilla.org/en-US/docs/Web/HTML/Element/th
+* https://developer.mozilla.org/en-US/docs/Web/HTML/Element/td
+* 
+* 
+* 
+* https://github.com/OvenMagnetron/oba
+ 
+
+
+# Christopher # 
+
+Als eerste 
+
+
+## HTML ## 
+
+
+
+
+
+## CSS ## 
+
+
+
+
+## Documentatie ## 
+
+
+# Anna-Kyra # 
+
+Als eerste 
+
+
+## HTML ## 
+
+
+
+
+
+## CSS ## 
+
+
+
+
+## Documentatie ## 
+
+
+# Capaciteiten van mijzelf # 

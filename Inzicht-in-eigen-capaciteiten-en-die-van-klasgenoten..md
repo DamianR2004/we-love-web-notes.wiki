@@ -173,12 +173,17 @@ Ook heb ik nog even in haar wiki gekeken van de client-website repo. Hier stond 
 
 ### Bronnen ### 
 
-* 
-* 
-* 
-* 
-* 
-* 
+* https://github.com/Anna-Kyra
+* https://github.com/Anna-Kyra/look-and-feel-corporate-identity
+* https://github.com/Anna-Kyra/the-client-website
+* https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-behavior
+* https://css-tricks.com/almanac/properties/s/scroll-behavior/
 
 
 # Capaciteiten van mijzelf # 
+
+Na het bekijken van de repo's van deze 3 klasgenoten heb ik weer veel dingen geleerd. En dan met name het vereenvoudigen van mijn code door het anders te schrijven/structureren in zowel HTML als CSS. Ook was het eens leuk om de websites van de anderen een keer te zien buiten je eigen opdrachtgevers-groep. 
+En hoe hun code in elkaar zit vergeleken met jezelf.  
+
+Zelf had ik ook nog dingen in mijn code staan die niet bij iedereen voorkwamen en dat waren deze 3 dingen:
+

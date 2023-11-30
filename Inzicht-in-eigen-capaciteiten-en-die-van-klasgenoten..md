@@ -185,5 +185,13 @@ Ook heb ik nog even in haar wiki gekeken van de client-website repo. Hier stond 
 Na het bekijken van de repo's van deze 3 klasgenoten heb ik weer veel dingen geleerd. En dan met name het vereenvoudigen van mijn code door het anders te schrijven/structureren in zowel HTML als CSS. Ook was het eens leuk om de websites van de anderen een keer te zien buiten je eigen opdrachtgevers-groep. 
 En hoe hun code in elkaar zit vergeleken met jezelf.  
 
-Zelf had ik ook nog dingen in mijn code staan die niet bij iedereen voorkwamen en dat waren deze 3 dingen:
+Zelf had ik ook nog dingen in mijn code/documentatie staan die niet bij iedereen voorkwamen en dat waren deze 2 dingen:
+
+* Gebruik van darkmode
+
+Niemand van deze 3 had darkmode op basis op OS in hun site gezet. Ik had dat wel gedaan door in de css ```@media (prefers-color-scheme: dark) {``` neer te zetten. Dit is voor mij handig omdat funda het zelf nog niet heeft en ik de custom proporties beter leer.
+
+* Testen neerzetten van W3C + Lighthouse in wiki
+
+Wat ik zelf ook nog doe wat anderen niet altijd deden is het toevoegen/ testen van de W3C validator en de lighthouse test. Zelf doe ik dit wel altijd zodat ik weet wat de score de keer ervoor was en kan ik het met de volgende sprint vergelijken. 
 
